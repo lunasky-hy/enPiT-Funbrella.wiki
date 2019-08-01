@@ -3,7 +3,7 @@
 ## 参考にするフレームワーク
 Git Flow
 
-参考
+参考  
 https://www.sejuku.net/blog/74224
 https://qiita.com/KosukeSone/items/514dd24828b485c69a05
 
@@ -14,14 +14,14 @@ https://qiita.com/KosukeSone/items/514dd24828b485c69a05
 ここで、ブランチ名の命名規則は `feature/issue[IssueNum]`
 ex)Issue番号8 => `feature/issue8`
 
-```
-# git branch
-master
-* develop
-
-# git checkout -b feature/issue8
-Switched to a new branch 'feature/issue8'
-```
+ ```
+ # git branch
+ master
+ * develop
+ 
+ # git checkout -b feature/issue8
+ Switched to a new branch 'feature/issue8'
+ ```
 1. 開発をする
 1. 開発が全て終わったらリモートにpush
 `git push origin feature/issue8`
