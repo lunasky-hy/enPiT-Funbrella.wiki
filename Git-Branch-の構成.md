@@ -31,4 +31,7 @@ base: develop <- compare: feature/issue8 (作業したブランチを選択)
 1. 次の開発へ
 
 ## 補足
+Developブランチがない！
+`git checkout -b develop origin/develop`
+
 よくわかんなかったらSlackで聞いてね。
