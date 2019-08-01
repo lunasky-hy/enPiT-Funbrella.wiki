@@ -8,6 +8,7 @@
 Javascriptの関数getCurrentPosition()を使って位置情報を取得する  
 実行する際は時間がかかることがあるため、「結果の通知を受ける関数」を渡す形で利用する必要がある  
 （機能5.1、5.2は機能４で実現が可能になる可能性が大いにある）  
+位置情報が取れなかった時のためにデフォルト値を設定しておくべき。  
 
 **document**  
 https://blog.codecamp.jp/javascript-geolocation  
