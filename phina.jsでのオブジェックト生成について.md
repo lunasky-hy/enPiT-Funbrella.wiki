@@ -10,3 +10,5 @@ https://qiita.com/alkn203/items/768e94e5cf8c5e1e2f5b
 setRandomePositionメソッドでランダムにオブジェクトを生成。
 
 http://phiary.me/phina-js-game-tie-up-100-line/
+
+## オブジェクト複数生成
